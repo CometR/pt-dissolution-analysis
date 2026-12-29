@@ -1,0 +1,37 @@
+{
+  "title": "Weighted ensemble simulations reveal divergent crystallinity loss in a platinum nanoparticle at comparable dissolution rates",
+  "upload_type": "software",
+  "description": "Main analysis code of the paper \"Weighted ensemble simulations reveal divergent crystallinity loss in a platinum nanoparticle at comparable dissolution rates\".",
+  "creators": [
+    {
+      "name": "Choi, Hyesung",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    },
+    {
+      "name": "Heo, Junyoung",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    },
+    {
+      "name": "Kim, Dongjun",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    },
+    {
+      "name": "Hong, NaHyeon",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    },
+    {
+      "name": "Kang, Sungsu",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    },
+    {
+      "name": "Ahn, Surl-Hee",
+      "affiliation": "University of California, Davis"
+    },
+    {
+      "name": "Park, Jungwon",
+      "affiliation": "Seoul National University; Institute for Basic Science (IBS)"
+    }
+  ],
+  "license": "gpl-3.0",
+  "access_right": "open"
+}
